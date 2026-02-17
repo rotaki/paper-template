@@ -1,0 +1,19 @@
+# Claude Code local settings
+.claude/
+
+# LaTeX build artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.bcf
+*.xml
+*.run.xml
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# Output — remove this line if you want to track the PDF
+*.pdf
